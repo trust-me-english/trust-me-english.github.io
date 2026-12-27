@@ -1,5 +1,5 @@
 const STORAGE_KEY = 'language';
-const PAGES = { ru: './', en: 'en.html', es: 'es.html' };
+const PAGES = { ru: './', en: 'en.html' };
 const RUSSIAN_READERS = ['ru', 'be', 'uk', 'kk', 'ky', 'uz', 'tg', 'hy', 'az', 'ka'];
 const isSearchBot = /bot|crawl|spider/i.test(navigator.userAgent);
 
@@ -7,8 +7,7 @@ function preferredLanguage() {
   const saved = localStorage.getItem(STORAGE_KEY);
   if (saved in PAGES) return saved;
   const browserLanguage = navigator.language.split('-')[0];
-  if (RUSSIAN_READERS.includes(browserLanguage)) return 'ru';
-  return browserLanguage === 'es' ? 'es' : 'en';
+  return RUSSIAN_READERS.includes(browserLanguage) ? 'ru' : 'en';
 }
 
 const isMainPage = document.documentElement.lang === 'ru';

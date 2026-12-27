@@ -6,7 +6,7 @@ Public pages for Trust Me English, served by GitHub Pages:
 - `privacy.ru.html`: Russian translation.
 - `terms.html`: Terms of Service (English).
 - `terms.ru.html`: Russian translation.
-- `index.html`, `en.html`, `es.html`: the home page in Russian, English and Spanish. The three files share one layout: change the layout in all of them.
+- `index.html`, `en.html`, `es.html`: the home page in Russian, English and Spanish. The Spanish page is hidden (no links to it, `noindex`) until the app works in Spanish. The three files share one layout: change the layout in all of them.
 - `home.css`: styles of the home page. `styles.css` belongs to the policy and terms pages.
 - `language.js`: sends a first-time visitor of `/` to the page in the browser language and remembers the language chosen in the menu.
 - `fonts/`: Golos Text and M PLUS Rounded 1c (SIL Open Font License), served from the site so that visitors' addresses do not go to Google.
