@@ -1,24 +1,128 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trust Me English</title>
-  <link rel="stylesheet" href="styles.css">
+  <title>Trust Me English: английский с нуля в приложении для iPhone</title>
+  <meta name="description" content="Приложение для iPhone: каждый день готовый план английского. Слова с картинками и озвучкой, аудио, предложения и грамматика на русском. Уровень A1 бесплатно.">
+  <meta name="theme-color" content="#0c1330">
+  <link rel="canonical" href="https://trustmeenglish.com/">
+  <link rel="alternate" hreflang="ru" href="https://trustmeenglish.com/">
+  <link rel="alternate" hreflang="en" href="https://trustmeenglish.com/en.html">
+  <link rel="alternate" hreflang="es" href="https://trustmeenglish.com/es.html">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="home.css">
+  <script src="language.js"></script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 40 40"><path fill="#ffcb57" d="M20 0C21.8 13 27 18.2 40 20 27 21.8 21.8 27 20 40 18.2 27 13 21.8 0 20 13 18.2 18.2 13 20 0Z"/></symbol>
+  <symbol id="apple" viewBox="0 0 20 24"><g fill="currentColor"><path d="M16.5 12.700c0-2.5 2-3.700 2.100-3.800-1.200-1.700-3-1.900-3.600-2-1.5-.2-3 .9-3.700.9-.8 0-2-.9-3.200-.9-1.700 0-3.200 1-4.100 2.400-1.700 3-.4 7.5 1.300 9.900.8 1.200 1.800 2.5 3.100 2.5 1.200-.1 1.700-.8 3.200-.8s1.900.8 3.200.8 2.200-1.200 3-2.400c1-1.400 1.300-2.700 1.400-2.800-.1 0-2.700-1-2.700-3.800zM14 5.400c.7-.8 1.100-2 1-3.100-1 0-2.200.7-2.900 1.5-.6.700-1.200 1.900-1 3 1.100.1 2.200-.6 2.900-1.400z"/></g></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c5 5.5 5 13.5 0 19c-5-5.5-5-13.5 0-19"/></g></symbol>
+  <symbol id="youtube" viewBox="0 0 48 48"><path fill="currentColor" fill-rule="evenodd" d="M12 9h24a9 9 0 0 1 9 9v12a9 9 0 0 1-9 9H12a9 9 0 0 1-9-9V18a9 9 0 0 1 9-9Zm8 8.5v13l11-6.5Z"/></symbol>
+  <symbol id="tiktok" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="6" d="M27 5v26.5a8.5 8.5 0 1 1-8.5-8.5M27 6c1 6 5.5 10 12 10.5"/></symbol>
+  <symbol id="instagram" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="4.5"><rect x="6" y="6" width="36" height="36" rx="11"/><circle cx="24" cy="24" r="8.5"/></g><circle cx="34.5" cy="13.5" r="2.5" fill="currentColor"/></symbol>
+</svg>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="topbar">
+      <div class="brand"><img src="images/icon.webp" width="240" height="240" alt="">Trust Me English</div>
+      <div class="topbar-actions">
+        <details class="languages">
+          <summary aria-label="Язык сайта: Русский"><svg aria-hidden="true"><use href="#globe"/></svg>Русский</summary>
+          <ul>
+            <li><a href="./" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+            <li><a href="en.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="es.html" hreflang="es" lang="es">Español</a></li>
+          </ul>
+        </details>
+        <span class="store"><svg aria-hidden="true"><use href="#apple"/></svg>Скоро в App Store</span>
+      </div>
+    </nav>
+    <div class="hero-text">
+      <h1><span>Начните английский сегодня.</span> <span>План уже готов</span></h1>
+      <p class="lead">Понедельника ждать не нужно: приложение уже подобрало слова, аудио и грамматику на день.</p>
+      <span class="store"><svg aria-hidden="true"><use href="#apple"/></svg>Скоро в App Store</span>
+    </div>
+    <div class="arc">
+      <svg class="arc-line" viewBox="0 0 1200 660" preserveAspectRatio="none" aria-hidden="true"><path d="M96 390C230 120 420 50 600 50S970 120 1104 390" fill="none" stroke="#ffcb57" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 17"/></svg>
+      <ol>
+        <li><svg aria-hidden="true"><use href="#star"/></svg><b>Повторить</b><span>старые слова</span></li>
+        <li><svg aria-hidden="true"><use href="#star"/></svg><b>Выучить</b><span>новые карточки</span></li>
+        <li><svg aria-hidden="true"><use href="#star"/></svg><b>Послушать</b><span>угадай на слух</span></li>
+        <li><svg aria-hidden="true"><use href="#star"/></svg><b>Собрать</b><span>предложения</span></li>
+        <li><svg aria-hidden="true"><use href="#star"/></svg><b>Разобрать</b><span>часть грамматики</span></li>
+      </ol>
+      <div class="phone"><img src="images/card.webp" width="640" height="1391" alt="Карточка со словом hello: картинка, перевод и озвучка"></div>
+    </div>
+  </div>
+</header>
+
 <main>
-  <header>
-    <h1>Trust Me English</h1>
-    <p class="meta">Learn English words with pictures, audio and spaced repetition.</p>
-  </header>
-  <ul>
-    <li><a href="privacy.html">Privacy Policy</a> · <a href="privacy.ru.html" lang="ru">Политика конфиденциальности</a></li>
-    <li><a href="terms.html">Terms of Service</a></li>
-  </ul>
-  <footer>
-    Contact: <a href="mailto:support@trustmeenglish.com">support@trustmeenglish.com</a>
-  </footer>
+  <section class="plan">
+    <div class="wrap split">
+      <div>
+        <h2>Порядок выбираете вы</h2>
+        <p class="lead">Не хочется новых слов? Начните с аудио. Приложение отметит готовое и покажет, что осталось.</p>
+      </div>
+      <div class="phone"><img src="images/plan.webp" width="640" height="1385" alt="План на сегодня: повторить слова, новые слова, угадай на слух, предложения, грамматика" loading="lazy"></div>
+    </div>
+  </section>
+
+  <div class="practice">
+    <section class="wrap ways">
+      <h2>Запоминайте слова по-разному</h2>
+      <p class="lead">По картинке, по буквам, на слух. А грамматика объяснит, как слова работают вместе.</p>
+      <ul>
+        <li><div class="phone"><img src="images/card.webp" width="640" height="1391" alt="Карточка со словом hello: картинка, перевод и озвучка" loading="lazy"></div><h3>Соберите</h3><p>слово по картинке, буква за буквой</p></li>
+        <li><div class="phone"><img src="images/choice.webp" width="640" height="1391" alt="Выбор слова: четыре варианта перевода" loading="lazy"></div><h3>Найдите</h3><p>перевод среди четырёх</p></li>
+        <li><div class="phone"><img src="images/listening.webp" width="640" height="1391" alt="Угадай: слово goodbye на слух" loading="lazy"></div><h3>Угадайте</h3><p>на слух, даже когда экран заблокирован</p></li>
+        <li><div class="phone"><img src="images/grammar.webp" width="640" height="1391" alt="Шпаргалка по глаголу to be" loading="lazy"></div><h3>Разберитесь</h3><p>почему <span lang="en">I am</span>, а не <span lang="en">I is</span></p></li>
+      </ul>
+    </section>
+
+    <section class="wrap split sentences">
+      <div>
+        <h2>Из знакомых слов соберите предложение</h2>
+        <p class="lead">Соединяйте выученные слова в предложения, а приложение сразу покажет, всё ли верно.</p>
+      </div>
+      <div class="exercise">
+        <p class="exercise-task">Мой брат обычно читает интересные книги по вечерам дома.</p>
+        <div class="exercise-words placed" lang="en"><span>My</span><span>brother</span><span>usually</span><span>reads</span></div>
+        <div class="exercise-words" lang="en"><span>evening</span><span>interesting</span><span>the</span><span>books</span><span>at</span><span>home</span><span>in</span></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="social">
+    <div class="wrap split">
+      <div>
+        <h2>Английские слова в вашей ленте</h2>
+        <p class="lead">Короткие видео со словами и предложениями. Выбирайте, где удобнее смотреть, и подписывайтесь.</p>
+      </div>
+      <ul>
+        <li><a href="https://www.youtube.com/@TrustMeEnglishRU"><svg aria-hidden="true"><use href="#youtube"/></svg>YouTube</a></li>
+      </ul>
+    </div>
+  </section>
 </main>
+
+<div class="ending">
+  <div class="wrap">
+    <section class="start">
+      <img src="images/icon.webp" width="240" height="240" alt="" loading="lazy">
+      <h2>Начните с уровня A1 бесплатно</h2>
+      <p>Больше тысячи слов и фраз, до 30 новых карточек в день. Премиум снимает дневные лимиты и открывает уровень A2.</p>
+      <span class="store"><svg aria-hidden="true"><use href="#apple"/></svg>Скоро в App Store</span>
+    </section>
+    <footer>
+      <a href="privacy.ru.html">Политика конфиденциальности</a>
+      <a href="terms.ru.html">Условия использования</a>
+      <a href="mailto:support@trustmeenglish.com">support@trustmeenglish.com</a>
+    </footer>
+  </div>
+</div>
 </body>
 </html>
