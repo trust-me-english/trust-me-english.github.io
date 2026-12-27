@@ -12,11 +12,11 @@ Plain HTML and one stylesheet, no build step.
 
 ## Publishing
 
-The repository is `trust-me-english/trust-me-english.github.io` on GitHub, served by GitHub Pages from `main`, folder `/ (root)`:
+The repository is `trust-me-english/trust-me-english.github.io` on GitHub, served by GitHub Pages from `main`, folder `/ (root)`, at trustmeenglish.com (the `CNAME` file; DNS is at Cloudflare):
 
-- https://trust-me-english.github.io/privacy.html
-- https://trust-me-english.github.io/privacy.ru.html
-- https://trust-me-english.github.io/terms.html
-- https://trust-me-english.github.io/terms.ru.html
+- https://trustmeenglish.com/privacy.html
+- https://trustmeenglish.com/privacy.ru.html
+- https://trustmeenglish.com/terms.html
+- https://trustmeenglish.com/terms.ru.html
 
 The privacy policy and terms URLs go to App Store Connect, TikTok for Developers and Meta for Developers.
